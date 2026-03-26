@@ -1,11 +1,48 @@
-<div align="center">
+# CashPro-OSS
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An open-source corporate treasury and liquidity management platform. Designed as a high-performance alternative to enterprise banking solutions.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Global Liquidity Dashboard**: Real-time visibility into cash positions across multiple entities and currencies.
+- **Treasury Intelligence**: AI-powered analysis for forecasting, risk management, and automated payment logic using Google Gemini.
+- **Technical Aesthetic**: A precise, data-dense interface inspired by mission control and professional financial instruments.
+- **Full-Stack Architecture**: Built with React, Vite, and Express for robust performance and easy integration.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- **Frontend**: React 19, Tailwind CSS 4, Recharts, Motion (Framer Motion v12).
+- **Backend**: Express.js with Vite middleware.
+- **AI**: Google Gemini API via `@google/genai`.
+- **Icons**: Lucide React.
+
+## Getting Started
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/your-username/cashpro-oss.git
+   cd cashpro-oss
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Set up environment variables**:
+   Create a `.env` file based on `.env.example` and add your `GEMINI_API_KEY`.
+
+4. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+5. **Build for production**:
+   ```bash
+   npm run build
+   npm start
+   ```
+
+## License
+
+Apache-2.0
